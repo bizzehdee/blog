@@ -8,6 +8,8 @@ description: "Manage a rugby league or union team: pick the squad and set the ta
 playStore: "https://play.google.com/store/apps/details?id=com.bizzeh.gaffer.rugby"
 price: "0"
 layout: "single"
+build:
+  list: never
 ---
 
 The Gaffer: Rugby is a single-player rugby management game. You manage a men's or a women's team in a world of clubs, players and competitions that is generated for each new game, so every career is different. All names are fictional.

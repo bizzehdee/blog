@@ -8,6 +8,8 @@ description: "Manage a football club: pick the team, set the tactics and watch t
 playStore: "https://play.google.com/store/apps/details?id=com.bizzeh.gaffer.football"
 price: "0"
 layout: "single"
+build:
+  list: never
 ---
 
 The Gaffer: Football is a single-player football management game. You manage a men's or a women's team in a world of clubs, players and competitions that is generated for each new game, so every career is different. All names are fictional.
