@@ -13,11 +13,11 @@ layout: "single"
 A crossword made of sums. Fill the grid with digits and operators so every row and column reads as a correct equation.
 
 - Three difficulties: 5x5, 7x7 and 11x11 grids
-- Easy and Medium are guaranteed solvable by logic alone, no guessing
+- Easy and Medium puzzles can always be solved by logic, without guessing
 - Normal arithmetic: multiplication and division before addition and subtraction
 - A daily puzzle with a streak, plus unlimited generated puzzles
 - Undo/redo, saved progress, statistics and nine themes
 - Suitable for children of around nine and up
-- No adverts, no in-app purchases, no accounts, no network requests
+- No adverts, in-app purchases, accounts or network requests
 
 [Privacy policy](privacy/)

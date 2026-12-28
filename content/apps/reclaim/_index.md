@@ -4,7 +4,7 @@ date: 2026-09-23T09:00:00+01:00
 draft: false
 author: ["darren horrocks"]
 weight: 3
-description: "Recover your storage space on your phone."
+description: "Get back storage space on your phone."
 playStore: "https://play.google.com/store/apps/details?id=com.bizzeh.reclaim"
 price: "Free, with an optional one-time upgrade"
 layout: "single"
@@ -18,9 +18,9 @@ Many phones save photos at a much higher quality than you can see. Reclaim re-en
 - Long runs keep going in the background and pick up where they left off if interrupted
 - RAW files, Motion Photos, PNG screenshots and already-compressed photos are skipped, and Reclaim says why
 - Optionally remove location and other details from photos as they are optimized
-- Includes photos and videos on an SD card
-- Everything happens on your phone. Nothing is uploaded
-- No account, no sign-in, no adverts
+- Works with photos and videos on an SD card too
+- Everything happens on your phone, and nothing is uploaded
+- No account, sign-in or adverts
 - Needs Android 11 or later
 
 Free users can optimize up to 500 photos in total. **Pro**, a one-time purchase with no subscription, removes the limit, optimizes videos too (re-encoded to HEVC where your phone's hardware can do it), and lets you set the compression level yourself.

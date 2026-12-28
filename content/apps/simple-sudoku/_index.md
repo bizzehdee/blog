@@ -10,7 +10,7 @@ price: "0"
 layout: "single"
 ---
 
-Sudoku that works offline, with nothing in the way. Every puzzle is generated on your device, so nothing is downloaded and nothing runs out.
+Sudoku that works offline. Every puzzle is generated on your device, so there's nothing to download and you never run out.
 
 - Four difficulties (easy, medium, hard, master), graded by the solving techniques a puzzle needs
 - Master+ mode: no assists, and one wrong digit ends the game
@@ -18,6 +18,6 @@ Sudoku that works offline, with nothing in the way. Every puzzle is generated on
 - Pencil marks, undo/redo, and hints that explain the next step
 - Stats, streaks, and light, dark and high contrast themes
 - A built-in walkthrough for anyone who has never played
-- No adverts, no analytics, no accounts, no network requests
+- No adverts, analytics, accounts or network requests
 
 [Privacy policy](privacy/)

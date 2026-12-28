@@ -13,6 +13,7 @@
   </div>
   {{ .Content }}
   {{ with .Params.playStore }}<p>{{ partial "play-badge.html" (dict "url" . "height" 80) }}</p>{{ end }}
+  {{ with .Params.desktopDownload }}<p><a href="{{ . }}">Download for Windows and Linux</a></p>{{ end }}
   <p><a href="{{ .Parent.RelPermalink }}">&larr; {{ .Parent.Title }}</a></p>
 </div>
 {{- end }}

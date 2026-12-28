@@ -4,41 +4,21 @@ date: 2026-12-27T09:00:00+00:00
 draft: false
 author: ["darren horrocks"]
 weight: 8
-description: "Play your Xbox console or the cloud on Windows, Linux and Android."
+description: "Play games from your Xbox console or the cloud on Windows, Linux and Android."
 playStore: "https://play.google.com/store/apps/details?id=com.bizzeh.seriousx"
+desktopDownload: "https://github.com/bizzehdee/seriousx/releases"
 price: "0"
 layout: "single"
 ---
 
-SeriousX streams games to your PC or phone, from your own Xbox console or from Xbox Cloud Gaming. It is available for Windows, Linux and Android.
+Play your Xbox on your phone, tablet or PC. SeriousX streams games from your own console, or from Xbox Cloud Gaming if your Game Pass plan includes it. It runs on Android, Windows and Linux.
 
-- [Download for Windows and Linux](https://github.com/bizzehdee/seriousx/releases)
-- [Source code](https://github.com/bizzehdee/seriousx)
-- [Report a problem or ask for a feature](https://github.com/bizzehdee/seriousx/issues)
+You'll need a controller connected to your phone or tablet, because there are no touch controls for games. To play from your console, turn on remote play in its settings first. It works with the Xbox One, Series S and Series X, and 5 GHz Wi-Fi is best.
 
-To play on your phone, you need:
+You can also browse your games, install them on your console, see what your friends are playing, and take screenshots or record while you play. On a phone or tablet it streams at 720p to go easy on your battery, but you can switch to full resolution in the settings. On a PC it streams at your console's full resolution and scales the picture to fit your screen, including 1080p and 4K.
 
-- A Microsoft account
-- An Xbox Series X, Series S or Xbox One with remote play turned on, or a Game Pass plan that includes cloud gaming
-- A game controller connected to your phone. There are no buttons on the screen to play with
+It's free, with no ads or tracking. You sign in on Microsoft's own page, so SeriousX never sees your password.
 
-What the Android app does:
+SeriousX is an independent app. It isn't made, endorsed or supported by Microsoft. Xbox and Game Pass are trademarks of the Microsoft group of companies.
 
-- Start a session on your console or in the cloud, and turn your console on from standby and off again
-- Play at 720p to save the battery, or at your console's full resolution
-- Show the whole picture, stretch it, or crop it to fill the screen
-- See the games on your console and in the cloud together. Search, sort and filter them, mark favourites, and hide what you do not play
-- Install a game that you own on your console, or remove one
-- See your achievements, how long you have played, and which friends are online
-- Take screenshots, record while you play, and save the last moments with instant replay
-- Look at the screenshots and clips that your console saved
-- Give your controller's buttons other jobs, with rumble where your controller and phone support it
-- No ads and no tracking
-- In English, French, Spanish and Brazilian Portuguese
-
-SeriousX has no servers of its own. It talks only to Microsoft's services and your console. You sign in on Microsoft's own page, and SeriousX never sees your password.
-
-
-SeriousX is an independent app. Microsoft did not make it, and does not endorse or support it. Xbox and Game Pass are trademarks of the Microsoft group of companies.
-
-[Privacy policy for the Android app](privacy/)
+[Source code](https://github.com/bizzehdee/seriousx) | [Report an issue](https://github.com/bizzehdee/seriousx/issues) | [Privacy policy for the Android app](privacy/)
